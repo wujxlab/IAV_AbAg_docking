@@ -1,12 +1,12 @@
 # IAV_AbAg_docking
-Data and scripts used in the study: *Modeling Antibody Interactions with Hemagglutinin and Neuraminidase Proteins of Influenza A Virus: Comprehensive Insights from Docking and AlphaFold3*
+Data and scripts used in the study: *Modeling Antibody Interactions with Hemagglutinin and Neuraminidase Proteins of Influenza A Virus: Insights into Applicability of Docking and AlphaFold3*
 
 ## Data
-The full datasets can be found here: https://zenodo.org/records/20579972 (DOI: 10.5281/zenodo.20579971)  
+The full datasets can be found here
 ### S156
-The S156 contains the DockQ scores of the seven docking methods (ClusPro, HADDOCK, HDock, ZDOCK, and GeoDock). AbAg_infor_156.csv contains the information table of antigen chains, heavy chains, and light chains for 156 influenza A virus antigen-antibody complexes.
+The S156 file contains DockQ scores from seven docking methods (ClusPro, HADDOCK, HDock, ZDOCK, and GeoDock), as well as confidence scores and DockQ scores from AlphaFold3. AbAg_infor_156.csv is an information table that records the antigen chain, heavy chain, and light chain information for 156 influenza A virus antigen-antibody complexes.
 ### S53
-The S53 contains the structures, confidence scores, and DockQ scores of 53 influenza A antibodies modeled by AlphaFold3以及和其他3种工具的HDOCK. The AlphaFold3_DockQ.txt file contains the DockQ scores of the 53 antibodies.
+The S53 file contains the confidence scores and DockQ scores for 53 influenza A virus antibody models built by AlphaFold3, together with results from three additional tools including HDOCK.
 ### S69
 The S69 contains the AlphaFold3 confidence scores and predicted antigen-antibody complexes structures for 8 influenza A antibody and 5 Chikungunya antibody.
 
@@ -44,4 +44,8 @@ Scripts for batch antibody structure prediction using IgFold.
 stat_AlphaFold3_summary_confidences_json.py
 ```
 The script recursively searches for AlphaFold3 summary confidence json files, extracts iptm, ptm, and pae, and calculates the average PAE between the antibody and antigen chains.
+```bash
+antibody_fv_structure_benchmark.py
+```
+This script calculates the RMSD and TM-score for CDRs, framework regions, and the Fv structure. 
 
